@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+}
+
+span {
+    line-height: 1; /* или normal, или конкретное значение */
+}
